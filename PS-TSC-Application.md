@@ -2,9 +2,9 @@
 The ISIS software project is a collection of planetary image processing applications for data collected by a wide range of sensors. The source code and issue tracker are hosted on [github](https://github.com/USGS-Astrogeology/ISIS3) and it's documentation is hosted on a separate [website](https://isis.astrogeology.usgs.gov/).
 
 ## History & Outlook
-Originating back in the 1970s, ISIS has a long history that is detailed [here](https://isis.astrogeology.usgs.gov/documents/IsisHistory/IsisHistory.html).
+Originating in the 1970s, ISIS has a long history that is detailed [here](https://isis.astrogeology.usgs.gov/documents/IsisHistory/IsisHistory.html).
 
-The USGS Astrogeology science center (ASC) has been the owner and maintainer of ISIS. Recently, the ASC has started transitioning the ISIS software project to open source and is seeking greater community involvement. A [technical committee](https://github.com/USGS-Astrogeology/ISIS_TC) has been stood up and governance of the project is being gradually transfered from the ASC to the ISIS technical committee (ISIS TC).
+The USGS Astrogeology Science Center (ASC) has been the owner and maintainer of ISIS. Recently, the ASC has started transitioning the ISIS software project to open source and is seeking greater community involvement. A [technical committee](https://github.com/USGS-Astrogeology/ISIS_TC) has been stood up and governance of the project is being gradually transferred from the ASC to the ISIS technical committee (ISIS TC).
 
 ## Metrics
 
@@ -28,7 +28,7 @@ project in the following areas:
 The ISIS software project is currently jointly governed by the [ISIS TC](https://github.com/USGS-Astrogeology/ISIS_TC).
 
 ## Governance, Contributions, Code of Conduct
-Contributions are proposed via pull request on Github and then reviewed by software developers at the ASC. Bug reports are posted as Github issues. For large changes, request for comments are posted on the github wiki.
+Contributions are proposed via pull request on GitHub and then reviewed by software developers at the ASC. Bug reports are posted as GitHub issues. For large changes, request for comments are posted on the GitHub wiki.
 
 The current contributing documents on the repository are out of date and the ISIS TC is working on updating them.
 
@@ -37,11 +37,11 @@ The project does not currently have a code of conduct.
 ## Tools
 The ISIS software project uses a variety of tools:
 
-- The source code is hosted on Github at https://github.com/USGS-Astrogeology/ISIS3
-- Releases of the source code are provided via Github https://github.com/USGS-Astrogeology/ISIS3/releases
-- Bug reports and enhancements are posted on Github issues https://github.com/USGS-Astrogeology/ISIS3/issues
-- Changes to the software are made via Github pull requests https://github.com/USGS-Astrogeology/ISIS3/pulls
-- Developer documentation and some user documentation are posted on the Github wiki https://github.com/USGS-Astrogeology/ISIS3/wiki
+- The source code is hosted on GitHub at https://github.com/USGS-Astrogeology/ISIS3
+- Releases of the source code are provided via GitHub https://github.com/USGS-Astrogeology/ISIS3/releases
+- Bug reports and enhancements are posted on GitHub issues https://github.com/USGS-Astrogeology/ISIS3/issues
+- Changes to the software are made via GitHub pull requests https://github.com/USGS-Astrogeology/ISIS3/pulls
+- Developer documentation and some user documentation are posted on the GitHub wiki https://github.com/USGS-Astrogeology/ISIS3/wiki
 - Usage questions and general software announcements are posted on a Discourse forum https://astrodiscuss.usgs.gov/
 - The full API and app documentation is hosted on a website https://isis.astrogeology.usgs.gov/
 - Data and test data are hosted on an rsync server run by the ASC
@@ -53,7 +53,7 @@ The ISIS software project uses a variety of tools:
 - A Jenkins CI server is currently under development at astroservices.usgs.gov/jenkins
 
 ## IP
-The ISIS software project is licensed under the UnLicense and committed to the public domain. The one IP concern is the use of the (Kakadu)[https://kakadusoftware.com/] library for JPEG2000 support. We have the ability to exclude it in a build, but it is important for processing images from the HiRISE instrument.
+The ISIS software project is currently licensed under the UnLicense and committed to the public domain. The one IP concern is the use of the (Kakadu)[https://kakadusoftware.com/] library for JPEG2000 support. We have the ability to exclude it in a build, but it is important for processing images from the HiRISE instrument.
 
 ## TC Members
 - [Andrew Annex](https://github.com/AndrewAnnex)
